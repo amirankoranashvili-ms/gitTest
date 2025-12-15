@@ -1,0 +1,25 @@
+Git Repository - The Project folder that contains all the project files and version history (.git file);
+
+Working Directory - The actual files that we see and edit;
+
+Staging Area(index) - Mediator area where we can organize changes before we commit them;
+
+Branch - Parallel version of our project. This allows us to work on a new feature or fix the bug apart from main code;
+
+HEAD - // todo;
+
+--- Commands ---
+
+> git add 
+Adds the file or directory from Working directory to Staging area. In short, starting to track a file.
+
+> git commit -m "..."
+Takes everything from staging area and permanently saves it in history. 
+
+> git status
+Shows the state of the working directory: which files are modified, staged, untracked.
+
+> git 
+
+
+
